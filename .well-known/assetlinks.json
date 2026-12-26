@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.virtualrelicyber.chessopennings",
+      "sha256_cert_fingerprints": [
+        "B6:CA:D4:FD:41:6B:99:90:38:F4:DD:2D:CA:FF:63:77:E7:2E:29:1E:59:36:CE:97:CE:81:F3:9D:DE:F7:DB:F3"
+      ]
+    }
+  }
+]
